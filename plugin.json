@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nsketch",
+  "displayName": "Nsketch AI",
+  "description": "Generate images, video and voice with the leading AI models, right from your agent.",
+  "version": "0.1.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Make a 5 second video of a corgi surfing at sunset",
+    "Generate a 16:9 product shot of a matte black watch",
+    "Turn this image into a slow cinematic clip"
+  ],
+  "author": { "name": "Nsketch AI", "url": "https://nsketch.ai" },
+  "homepage": "https://nsketch.ai/mcp",
+  "repository": "https://github.com/Nsketch-AI/gemini-plugin",
+  "license": "MIT",
+  "keywords": ["nsketch", "image-generation", "video-generation", "voice", "mcp"]
+}

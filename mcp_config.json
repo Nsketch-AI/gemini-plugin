@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nsketch": {
+      "serverUrl": "https://nsketch.ai/api/mcp"
+    }
+  }
+}

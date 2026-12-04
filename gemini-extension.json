@@ -1,0 +1,11 @@
+{
+  "name": "nsketch",
+  "version": "0.1.0",
+  "description": "Generate images, video and voice with the leading AI models, right from Gemini CLI.",
+  "mcpServers": {
+    "nsketch": {
+      "httpUrl": "https://nsketch.ai/api/mcp"
+    }
+  },
+  "contextFileName": "rules/AGENTS.md"
+}
